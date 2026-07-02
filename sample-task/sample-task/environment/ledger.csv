@@ -1,0 +1,10 @@
+session_id,turn,action,direction,item,treasure
+s1,1,move,north,,
+s1,2,buy,,brass_key,
+s1,3,move,north,,
+s1,4,score,,,gold_idol
+s2,1,move,north,,
+s2,2,move,north,,
+s2,3,buy,,cursed_potion,
+s2,4,score,,,gold_idol
+s2,5,score,,,gold_idol

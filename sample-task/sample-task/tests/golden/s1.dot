@@ -1,0 +1,12 @@
+digraph s1 {
+  rankdir=LR;
+  "entrance" [shape=ellipse];
+  "hall" [shape=ellipse];
+  "vault" [shape=ellipse];
+  "t2_buy" [shape=box, label="buy: brass_key"];
+  "t4_score" [shape=box, label="score: gold_idol"];
+  "entrance" -> "hall" [label="north", color=green, style=solid];
+  "hall" -> "t2_buy" [label="buy", color=green, style=solid];
+  "hall" -> "vault" [label="north", color=green, style=solid];
+  "vault" -> "t4_score" [label="score", color=green, style=solid];
+}

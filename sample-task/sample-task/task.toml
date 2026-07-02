@@ -1,0 +1,38 @@
+id = "5a1dd476-022e-483a-866a-b99bf498e80e"
+title = "Audit and Fix a Flask Text Adventure with Graphviz"
+category = "backend-debugging"
+language = "python"
+difficulty = "medium"
+
+tags = [
+    "flask",
+    "api-validation",
+    "docker",
+    "pytest",
+    "graphviz",
+    "data-reconciliation",
+]
+
+description = """
+The cavern challenge leaderboard contains perfect scores from runs that
+traverse locked doors and buy negative-cost potions. A provided Flask API
+serves the game map, inventory rules, and score submission endpoints,
+while a CSV ledger records player sessions turn by turn. The task is to
+fix the API validation gaps and implement a Python library function that
+reconciles each ledger row against the live API, then emits deterministic
+Graphviz DOT reports matching golden output files.
+"""
+
+[environment]
+build_context = "."
+dockerfile = "environment/Dockerfile"
+
+[tests]
+entrypoint = "tests/test.sh"
+
+[solution]
+entrypoint = "solution/solve.sh"
+
+[grading]
+type = "test_pass_fail"
+timeout_seconds = 120

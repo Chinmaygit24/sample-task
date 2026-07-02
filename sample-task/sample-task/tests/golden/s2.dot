@@ -1,0 +1,14 @@
+digraph s2 {
+  rankdir=LR;
+  "entrance" [shape=ellipse];
+  "hall" [shape=ellipse];
+  "vault" [shape=ellipse];
+  "t3_buy" [shape=box, label="buy: cursed_potion"];
+  "t4_score" [shape=box, label="score: gold_idol"];
+  "t5_score" [shape=box, label="score: gold_idol"];
+  "entrance" -> "hall" [label="north", color=green, style=solid];
+  "hall" -> "vault" [label="north", color=red, style=dashed];
+  "hall" -> "t3_buy" [label="buy", color=red, style=dashed];
+  "hall" -> "t4_score" [label="score", color=red, style=dashed];
+  "hall" -> "t5_score" [label="score", color=red, style=dashed];
+}
